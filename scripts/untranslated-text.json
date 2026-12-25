@@ -2437,12 +2437,6 @@
       "Loading",
       "Loading the table"
     ],
-    "components/UnofficialPackNotice.tsx": [
-      "This campaign is a fan-created work and is not affiliated with, sponsored by, or endorsed by {…}.",
-      "This campaign is community-created content and does not ship with Open Game Master.",
-      "Unofficial community campaign",
-      "Unofficial community campaign."
-    ],
     "components/VoicePicker.tsx": [
       "{…}: custom voice"
     ],

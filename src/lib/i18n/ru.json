@@ -1,5 +1,9 @@
 {
   "messages": {
+    "This campaign is a fan-created work and is not affiliated with, sponsored by, or endorsed by {holder}.": "Эта кампания создана фанатами и не связана с правообладателем ({holder}), не спонсируется и не одобряется им.",
+    "This campaign is community-created content and does not ship with Open Game Master.": "Эта кампания создана сообществом и не входит в поставку Open Game Master.",
+    "Unofficial community campaign": "Неофициальная кампания сообщества",
+    "Unofficial community campaign.": "Неофициальная кампания сообщества.",
     "{feet} ft dragging": "{feet} фт волоком",
     "out of reach": "вне досягаемости",
     "{feet} ft jump": "прыжок {feet} фт",

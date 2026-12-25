@@ -1,5 +1,9 @@
 {
   "messages": {
+    "This campaign is a fan-created work and is not affiliated with, sponsored by, or endorsed by {holder}.": "Bu kampanya hayranlar tarafından oluşturulmuş bir eserdir; {holder} ile bağlantısı yoktur, onun sponsorluğunda değildir ve onun tarafından onaylanmamıştır.",
+    "This campaign is community-created content and does not ship with Open Game Master.": "Bu kampanya topluluk tarafından oluşturulmuş bir içeriktir ve Open Game Master ile birlikte dağıtılmaz.",
+    "Unofficial community campaign": "Resmî olmayan topluluk kampanyası",
+    "Unofficial community campaign.": "Resmî olmayan topluluk kampanyası.",
     "{feet} ft dragging": "sürüklerken {feet} fit",
     "out of reach": "erişim dışında",
     "{feet} ft jump": "{feet} fit sıçrama",

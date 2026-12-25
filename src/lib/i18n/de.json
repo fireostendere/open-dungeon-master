@@ -1,5 +1,9 @@
 {
   "messages": {
+    "This campaign is a fan-created work and is not affiliated with, sponsored by, or endorsed by {holder}.": "Diese Kampagne ist ein Fanwerk; {holder} steht damit in keiner Verbindung, sponsert sie nicht und hat sie nicht gebilligt.",
+    "This campaign is community-created content and does not ship with Open Game Master.": "Diese Kampagne wurde von der Community erstellt und wird nicht mit Open Game Master ausgeliefert.",
+    "Unofficial community campaign": "Inoffizielle Kampagne der Community",
+    "Unofficial community campaign.": "Inoffizielle Kampagne der Community.",
     "{feet} ft dragging": "{feet} m beim Ziehen",
     "out of reach": "außer Reichweite",
     "{feet} ft jump": "Sprung {feet} m",

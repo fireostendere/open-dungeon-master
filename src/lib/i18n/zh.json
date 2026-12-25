@@ -1,5 +1,9 @@
 {
   "messages": {
+    "This campaign is a fan-created work and is not affiliated with, sponsored by, or endorsed by {holder}.": "本战役由粉丝创作，与{holder}无隶属关系，也未获得其赞助或认可。",
+    "This campaign is community-created content and does not ship with Open Game Master.": "本战役由社区创作，不随 Open Game Master 分发。",
+    "Unofficial community campaign": "非官方社区战役",
+    "Unofficial community campaign.": "非官方社区战役。",
     "{feet} ft dragging": "拖动 {feet} 尺",
     "out of reach": "超出范围",
     "{feet} ft jump": "跳跃 {feet} 尺",
