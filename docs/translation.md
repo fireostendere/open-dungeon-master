@@ -312,3 +312,10 @@ Every contributor writes English; nobody has to translate their own feature.
   listed in `scripts/untranslated-text.json`, which only shrinks: when you
   translate one of those lines, run
   `node scripts/shrink-untranslated-text.mjs` and commit the shorter list.
+- To choose a small batch from that list, run
+  `node scripts/report-untranslated-text.mjs` (or add
+  `--area app/campaigns --json`). It lists candidates with an exact
+  message key in every catalog, separately from partial, contextual and
+  dynamic candidates. Check the whole sentence and its meaning before
+  using a key. This is a read-only report on the baseline, not a check
+  against the current source or a new release gate.
